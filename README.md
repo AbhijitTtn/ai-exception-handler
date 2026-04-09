@@ -5,9 +5,9 @@
 This project is a **Spring Boot-based AI-powered exception handling
 system** that automatically:
 
--   Captures runtime exceptions globally\
--   Sends the exception details to an AI model\
--   Generates a possible fix/solution\
+-   Captures runtime exceptions globally
+-   Sends the exception details to an AI model
+-   Generates a possible fix/solution
 -   Notifies the team via Slack
 
 👉 **Goal:** Reduce debugging time and improve production issue handling
@@ -17,9 +17,9 @@ system** that automatically:
 ## 🧠 Key Features
 
 -   ✅ Global Exception Handling using `@RestControllerAdvice`\
--   🤖 AI-based fix suggestions using Spring AI\
--   🔔 Real-time Slack notifications\
--   🧩 Clean layered architecture\
+-   🤖 AI-based fix suggestions using Spring AI
+-   🔔 Real-time Slack notifications
+-   🧩 Clean layered architecture
 -   ⚡ Plug-and-play design
 
 ------------------------------------------------------------------------
